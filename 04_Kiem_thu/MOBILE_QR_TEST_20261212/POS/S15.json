@@ -1,0 +1,21 @@
+[
+  {
+    "id": 43,
+    "state": "draft",
+    "total": 31900,
+    "table": null,
+    "code": "S15",
+    "mode": "Mang đi",
+    "customer": "QA Mang Di 1212",
+    "phone": "+84900000001",
+    "slot": "2026-12-12T18:00:00.000+07:00",
+    "lines": [
+      [
+        "[CF003] Bạc xỉu",
+        1,
+        29000,
+        31900
+      ]
+    ]
+  }
+]

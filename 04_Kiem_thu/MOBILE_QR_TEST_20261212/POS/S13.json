@@ -1,0 +1,21 @@
+[
+  {
+    "id": 41,
+    "state": "draft",
+    "total": 44000,
+    "table": null,
+    "code": "S13",
+    "mode": "Dùng tại chỗ",
+    "customer": null,
+    "phone": null,
+    "slot": null,
+    "lines": [
+      [
+        "[CF001] Cà phê đen",
+        2,
+        20000,
+        44000
+      ]
+    ]
+  }
+]

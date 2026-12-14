@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_coffee_root"
+        name="Quản lý quán cà phê UTH"
+        sequence="25"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"
+        web_icon="point_of_sale,static/description/icon.png"/>
+
+    <menuitem
+        id="menu_coffee_sale"
+        name="Bán hàng"
+        parent="menu_coffee_root"
+        sequence="10"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_open_pos"
+        name="Mở quầy"
+        parent="menu_coffee_sale"
+        action="point_of_sale.action_pos_config_kanban"
+        sequence="10"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_orders"
+        name="Đơn hàng"
+        parent="menu_coffee_sale"
+        action="point_of_sale.action_pos_pos_form"
+        sequence="20"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_payments"
+        name="Thanh toán"
+        parent="menu_coffee_sale"
+        action="point_of_sale.action_pos_payment_form"
+        sequence="30"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_products"
+        name="Sản phẩm"
+        parent="menu_coffee_root"
+        sequence="20"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_product_catalog"
+        name="Đồ uống và hàng hóa"
+        parent="menu_coffee_products"
+        action="point_of_sale.product_template_action_pos_product"
+        sequence="10"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_pos_category"
+        name="Danh mục quầy"
+        parent="menu_coffee_products"
+        action="point_of_sale.product_pos_category_action"
+        sequence="20"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_customers"
+        name="Khách hàng"
+        parent="menu_coffee_root"
+        action="contacts.action_contacts"
+        sequence="30"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_reporting"
+        name="Báo cáo"
+        parent="menu_coffee_root"
+        sequence="40"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_order_analysis"
+        name="Phân tích đơn hàng"
+        parent="menu_coffee_reporting"
+        action="point_of_sale.action_report_pos_order_all"
+        sequence="10"
+        groups="group_coffee_staff,group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_session_report"
+        name="Báo cáo phiên"
+        parent="menu_coffee_reporting"
+        action="point_of_sale.action_report_pos_daily_sales_reports"
+        sequence="20"
+        groups="group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_stock"
+        name="Kho"
+        parent="menu_coffee_root"
+        sequence="50"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_quants"
+        name="Tồn kho"
+        parent="menu_coffee_stock"
+        action="stock.action_view_quants"
+        sequence="10"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_receipts"
+        name="Phiếu nhập"
+        parent="menu_coffee_stock"
+        action="stock.action_picking_tree_incoming"
+        sequence="20"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_inventory"
+        name="Kiểm kê"
+        parent="menu_coffee_stock"
+        action="stock.action_view_inventory_tree"
+        sequence="30"
+        groups="group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_purchase"
+        name="Mua hàng"
+        parent="menu_coffee_root"
+        sequence="55"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem id="menu_coffee_purchase_vendors" name="Nhà cung cấp"
+        parent="menu_coffee_purchase" action="account.res_partner_action_supplier" sequence="10"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem id="menu_coffee_purchase_orders" name="Đơn mua hàng"
+        parent="menu_coffee_purchase" action="purchase.purchase_rfq" sequence="20"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem id="menu_coffee_purchase_receipts" name="Phiếu nhập kho"
+        parent="menu_coffee_purchase" action="stock.action_picking_tree_incoming" sequence="30"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem id="menu_coffee_purchase_bills" name="Hóa đơn nhà cung cấp"
+        parent="menu_coffee_purchase" action="account.action_move_in_invoice_type" sequence="40"
+        groups="group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_invoice"
+        name="Hóa đơn khách"
+        parent="menu_coffee_root"
+        action="account.action_move_out_invoice"
+        sequence="60"
+        groups="group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_bom"
+        name="Công thức pha chế"
+        parent="menu_coffee_root"
+        action="mrp.mrp_bom_form_action"
+        sequence="70"
+        groups="group_coffee_manager,base.group_system"/>
+
+    <menuitem
+        id="menu_coffee_config"
+        name="Cấu hình"
+        parent="menu_coffee_root"
+        sequence="90"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_pos_config"
+        name="Quầy bán hàng"
+        parent="menu_coffee_config"
+        action="point_of_sale.action_pos_config_tree"
+        sequence="10"
+        groups="group_coffee_manager,base.group_system"/>
+    <menuitem
+        id="menu_coffee_floors"
+        name="Khu vực và bàn"
+        parent="menu_coffee_config"
+        action="pos_restaurant.action_restaurant_floor_form"
+        sequence="20"
+        groups="group_coffee_manager,base.group_system"/>
+</odoo>

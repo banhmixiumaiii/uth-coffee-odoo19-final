@@ -1,0 +1,12 @@
+TimeCreated : 12/2/2026 2:59:46 PM
+Id          : 12
+TimeCreated : 12/2/2026 2:59:33 PM
+Id          : 12
+Message     : The operating system started at system time ‎2026‎-‎12‎-‎02T07:59:32.500000000Z.
+TimeCreated : 12/2/2026 2:59:23 PM
+Id          : 13
+Message     : The operating system is shutting down at system time ‎2026‎-‎12‎-‎02T07:59:23.145481800Z.
+TimeCreated : 12/2/2026 2:59:47 PM
+Id          : 6005
+TimeCreated : 12/2/2026 2:59:17 PM
+Id          : 6006

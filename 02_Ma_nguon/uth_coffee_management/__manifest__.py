@@ -1,0 +1,36 @@
+{
+    "name": "Quản lý quán cà phê UTH",
+    "summary": "Khung ứng dụng, menu tiếng Việt và phân quyền quán cà phê",
+    "version": "19.0.3.1.0",
+    "category": "Sales/Point of Sale",
+    "license": "LGPL-3",
+    "author": "UTH",
+    "depends": [
+        "point_of_sale",
+        "pos_restaurant",
+        "pos_self_order",
+        "pos_mrp",
+        "stock",
+        "purchase",
+        "purchase_stock",
+        "mrp",
+        "account",
+        "contacts",
+        "product",
+    ],
+    "data": [
+        "security/coffee_security.xml",
+        "views/coffee_menus.xml",
+        "views/self_order_index.xml",
+    ],
+    "assets": {
+        "pos_self_order.assets": [
+            "uth_coffee_management/static/src/self_order/landing_page.js",
+            "uth_coffee_management/static/src/self_order/landing_page.xml",
+            "uth_coffee_management/static/src/self_order/action_buttons.xml",
+            "uth_coffee_management/static/src/self_order/self_order.scss",
+        ],
+    },
+    "application": True,
+    "installable": True,
+}

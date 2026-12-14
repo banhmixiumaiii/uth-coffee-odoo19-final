@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="uth_coffee_management.SelfOrderMenu"
+       t-inherit="pos_self_order.ProductListPage" t-inherit-mode="extension">
+        <xpath expr="//div[@t-ref='category_container']" position="before">
+            <div t-if="uthCoffeeBranding" class="uth-self-order-menu-brand d-flex align-items-center">
+                <img t-attf-src="/web/binary/company_logo?company={{selfOrder.config.company_id.id}}"
+                     width="56" height="56" alt="UTH Coffee"/>
+            </div>
+        </xpath>
+        <xpath expr="//div[@t-ref='product_list']" position="attributes">
+            <attribute name="class" add="uth-self-order-menu-scroll" separator=" "/>
+        </xpath>
+    </t>
+    <t t-name="uth_coffee_management.SelfOrderProductActions"
+       t-inherit="pos_self_order.ProductPage" t-inherit-mode="extension">
+        <xpath expr="//button[@t-on-click='addToCart']" position="attributes">
+            <attribute name="class" add="uth-self-order-action" separator=" "/>
+        </xpath>
+    </t>
+    <t t-name="uth_coffee_management.SelfOrderComboActions"
+       t-inherit="pos_self_order.ComboPage" t-inherit-mode="extension">
+        <xpath expr="//button[@t-on-click='next'][@t-if='!state.showResume']" position="attributes">
+            <attribute name="class" add="uth-self-order-action" separator=" "/>
+        </xpath>
+        <xpath expr="//button[@t-on-click='next'][@t-elif='selfOrder.ordering']" position="attributes">
+            <attribute name="class" add="uth-self-order-action" separator=" "/>
+        </xpath>
+    </t>
+    <t t-name="uth_coffee_management.SelfOrderCartActions"
+       t-inherit="pos_self_order.OrderWidget" t-inherit-mode="extension">
+        <xpath expr="//button[@t-on-click='props.action']" position="attributes">
+            <attribute name="t-attf-class" add="uth-self-order-action" separator=" "/>
+        </xpath>
+    </t>
+    <t t-name="uth_coffee_management.SelfOrderStandActions"
+       t-inherit="pos_self_order.StandNumberPage" t-inherit-mode="extension">
+        <xpath expr="//button[@t-on-click='confirm']" position="attributes">
+            <attribute name="class" add="uth-self-order-action" separator=" "/>
+        </xpath>
+    </t>
+    <t t-name="uth_coffee_management.SelfOrderPaymentActions"
+       t-inherit="pos_self_order.PaymentPage" t-inherit-mode="extension">
+        <xpath expr="//button[@t-on-click='startPayment']" position="attributes">
+            <attribute name="class" add="uth-self-order-action" separator=" "/>
+        </xpath>
+    </t>
+    <t t-name="uth_coffee_management.SelfOrderConfirmationActions"
+       t-inherit="pos_self_order.ConfirmationPage" t-inherit-mode="extension">
+        <xpath expr="//button[@t-on-click='backToHome']" position="attributes">
+            <attribute name="class" add="uth-self-order-action" separator=" "/>
+        </xpath>
+    </t>
+</templates>

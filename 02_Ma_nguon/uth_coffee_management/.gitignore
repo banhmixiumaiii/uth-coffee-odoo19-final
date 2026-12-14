@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Dữ liệu, bản sao lưu và nhật ký cục bộ
+/backups/
+/qa_reports/
+/filestore/
+*.dump
+*.uthdb
+*.dpapi
+*.log
+*.log.*
+*.tmp
+*.swp
+.env
+.env.*
+!.env.example
+odoo.conf
+
+# Tệp cục bộ của trình chỉnh sửa và hệ điều hành
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

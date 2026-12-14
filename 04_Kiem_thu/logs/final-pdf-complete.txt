@@ -1,0 +1,3 @@
+final-invoice: HTTP 200, 58128 bytes, 1 pages, expected text 'INV/2026/00001'
+final-vendor-bill: HTTP 200, 57395 bytes, 1 pages, expected text 'HÓA Đ/2026/12/0001'
+final-sales-report: HTTP 200, 23199 bytes, 1 pages, expected text '27.500'

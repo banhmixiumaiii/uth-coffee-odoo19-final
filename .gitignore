@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+~$*
+Thumbs.db
+.DS_Store
+
+# Database and filestore backups: keep sensitive archives out of Git
+/07_Database_Backup/*
+!/07_Database_Backup/*.md
+/backups/
+*.zip
+*.dump
+*.backup
+*.sql.gz

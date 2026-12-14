@@ -1,0 +1,39 @@
+table ID 14 PASS
+table ID 15 PASS
+table ID 16 PASS
+table ID 17 PASS
+table ID 18 PASS
+table ID 19 PASS
+table ID 20 PASS
+table ID 21 PASS
+table ID 22 PASS
+table ID 23 PASS
+table ID 24 PASS
+table ID 25 PASS
+table ID 2 PASS
+table ID 3 PASS
+table ID 4 PASS
+table ID 5 PASS
+table ID 6 PASS
+table ID 7 PASS
+table ID 8 PASS
+table ID 9 PASS
+table ID 10 PASS
+table ID 11 PASS
+table ID 12 PASS
+table ID 13 PASS
+general QR PASS
+GET /web/login: 404
+GET /web/database/manager: 404
+GET /odoo: 404
+POST /web/session/authenticate: 404
+POST /jsonrpc: 404
+POST /web/dataset/call_kw: 404
+POST /xmlrpc/2/object: 404
+POST /pos/ping: 404
+GET /web/binary/company_logo?company=1: 200
+GET /web/binary/company_logo?company=2: 404
+GET /web/static/lib/odoo_ui_icons/fonts/odoo_ui_icons.woff2: 200
+GET /web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2: 200
+GET /website/translations: 200
+25/25 passed after restart and child recovery

@@ -1,0 +1,7 @@
+ uth_coffee_qa    | on
+ id | state  | cash_register_balance_start | cash_register_balance_end_real |       name        | move_state 
+ 11 | closed |                      100000 |                         127500 | POSS/2026/12/0004 | posted
+ 36 | done  | mobile |        27500 |       27500 |   27500 |                 4
+ enabled_crons 
+ enabled_smtp 
+ enabled_payment_providers 

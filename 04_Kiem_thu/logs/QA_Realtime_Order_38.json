@@ -1,0 +1,1 @@
+{"order_ids": [38], "response_status": 200, "result_fields": ["pos.order", "pos.order.line", "pos.payment", "pos.payment.method", "product.attribute.custom.value"]}

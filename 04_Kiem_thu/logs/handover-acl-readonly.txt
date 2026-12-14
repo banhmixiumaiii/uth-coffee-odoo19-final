@@ -1,0 +1,18 @@
+staff superuser=False
+manager superuser=False
+model | id | field | staff read/write | manager read/write
+product.template | 61 | list_price | ALLOW/DENY | ALLOW/ALLOW
+product.product | 61 | lst_price | ALLOW/DENY | ALLOW/ALLOW
+mrp.bom | 10 | product_qty | ALLOW/DENY | ALLOW/ALLOW
+mrp.bom.line | 37 | product_qty | ALLOW/DENY | ALLOW/ALLOW
+stock.quant | 29 | inventory_quantity | ALLOW/DENY | ALLOW/ALLOW
+stock.picking | 25 | scheduled_date | DENY/DENY | ALLOW/ALLOW
+stock.picking | 31 | scheduled_date | ALLOW/ALLOW | ALLOW/ALLOW
+stock.move | 101 | product_uom_qty | DENY/DENY | ALLOW/ALLOW
+purchase.order | 5 | partner_id | DENY/DENY | ALLOW/ALLOW
+purchase.order.line | 13 | price_unit | DENY/DENY | ALLOW/ALLOW
+account.move | 11 | ref | DENY/DENY | ALLOW/ALLOW
+account.move.line | 34 | price_unit | DENY/DENY | ALLOW/ALLOW
+Recipe codes: [('UTH-KIT-CF001', 3), ('UTH-KIT-CF002', 3), ('UTH-KIT-CF003', 4), ('UTH-KIT-CF004', 5), ('UTH-KIT-TT001', 4), ('UTH-KIT-TT002', 4), ('UTH-KIT-TS001', 5), ('UTH-KIT-TS002', 5)]
+Product Unit digits: 3
+read-only ORM review complete

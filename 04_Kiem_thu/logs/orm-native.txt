@@ -1,0 +1,1 @@
+{'id': 'NATIVEINV', 'status': 'PASS', 'evidence': [34, 'INV/2026/00002', 61801, 35, -25000.0]}

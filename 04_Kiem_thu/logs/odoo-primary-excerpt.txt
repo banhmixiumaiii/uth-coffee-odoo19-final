@@ -1,0 +1,7 @@
+KeyError: 76
+KeyError: 76
+KeyError: 76
+KeyError: 76
+KeyError: 76
+2026-12-02 07:59:16,719 30568 ERROR ? odoo.addons.bus.models.bus: Bus.loop error, sleep and retry
+2026-12-02 07:59:54,252 7428 INFO ? odoo.service.server: HTTP service (werkzeug) running on [máy nội bộ]:8069

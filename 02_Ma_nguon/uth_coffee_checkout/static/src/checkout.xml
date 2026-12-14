@@ -1,0 +1,23 @@
+<templates xml:space="preserve">
+  <t t-name="uth_coffee_checkout.Tools" t-inherit="point_of_sale.ControlButtons" t-inherit-mode="extension">
+    <xpath expr="//t[@t-if='props.showRemainingButtons']/div/button[hasclass('o_pricelist_button')]" position="before">
+      <button t-att-class="buttonClass" t-on-click="uthKitchen" t-att-disabled="!pos.getOrder()?.lines.length">Phiếu chế biến</button>
+      <button t-att-class="buttonClass" t-on-click="uthDrawer">Mở két</button>
+      <button t-att-class="buttonClass" t-on-click="uthChange">Đổi PIN · Admin</button>
+    </xpath>
+  </t>
+  <t t-name="uth_coffee_checkout.Bank" t-inherit="point_of_sale.PaymentScreenButtons" t-inherit-mode="extension">
+    <xpath expr="//div[hasclass('payment-buttons')]" position="inside">
+      <button t-if="uthBank" class="button btn btn-primary btn-lg py-3" t-on-click="uthPrint">In QR DEMO · Chờ thanh toán</button>
+    </xpath>
+  </t>
+  <t t-name="uth_coffee_checkout.Receipt" t-inherit="point_of_sale.OrderReceipt" t-inherit-mode="extension">
+    <xpath expr="//ReceiptHeader" position="before">
+      <div class="text-center fw-bold">UTH Coffee · <t t-esc="order.finalized ? 'ĐÃ THANH TOÁN' : 'TẠM TÍNH'"/></div>
+      <div class="text-center"><t t-esc="order.pos_reference || order.tracking_number"/> <t t-if="order.table_id || order.self_ordering_table_id"> · Bàn <t t-esc="(order.table_id || order.self_ordering_table_id).table_number"/></t></div>
+    </xpath>
+    <xpath expr="//div[hasclass('paymentlines')]/t[@t-esc='line.payment_method_id.name']" position="before">
+      <span t-if="line.payment_method_id.is_cash_count and line.amount > 0">Khách đưa · </span>
+    </xpath>
+  </t>
+</templates>

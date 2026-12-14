@@ -1,0 +1,6 @@
+{'id': 'CAT', 'status': 'PASS', 'evidence': [91, 7, 32000.0]}
+{'id': 'PO', 'status': 'PASS', 'evidence': ['P00005', 360000.0, 'WH/IN/00005']}
+{'id': 'RCV', 'status': 'PASS', 'evidence': ['WH/IN/00005', {'NL001': 14.975, 'NL002': 14.97, 'NL010': 59.85}, {'NL001': 16.975, 'NL002': 14.97, 'NL010': 59.85}]}
+{'id': 'BILL', 'status': 'PASS', 'evidence': ['HÓA Đ/2026/12/0001', 396000.0]}
+{'id': 'ACL', 'status': 'PASS', 'evidence': 'Manager can edit PO; staff cannot read PO; [demo chỉ đọc] can read but cannot edit PO'}
+{'id': 'QRCFG', 'status': 'PASS', 'evidence': [1, 10, 'CF002', 25000.0]}

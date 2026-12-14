@@ -1,0 +1,6 @@
+{'id': 'SALE', 'status': 'PASS', 'evidence': [28, 'done', 27500.0, True]}
+{'id': 'BOM', 'status': 'PASS', 'evidence': [['WH/POS/00022'], {'NL001': 16.975, 'NL002': 14.97, 'NL010': 59.85}, {'NL001': 16.95, 'NL002': 14.94, 'NL010': 59.7}]}
+{'id': 'INV', 'status': 'PASS', 'evidence': ['INV/2026/00001', 27500.0]}
+{'id': 'RPT', 'status': 'PASS', 'evidence': [28, 27500.0, 16.95]}
+{'id': 'CANCEL', 'status': 'PASS', 'evidence': [32, {'NL001': 16.95, 'NL002': 14.94, 'NL010': 59.7}]}
+{'id': 'REFUND', 'status': 'PASS', 'evidence': [33, 'WH/POS/00023', {'NL001': 16.95, 'NL002': 14.94, 'NL010': 59.7}, {'NL001': 16.975, 'NL002': 14.97, 'NL010': 59.85}]}

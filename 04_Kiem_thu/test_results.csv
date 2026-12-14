@@ -1,0 +1,31 @@
+﻿id,test_case,status,evidence,artifacts
+MAIN,Xác nhận lỗi trên database chính,PASS,Administrator tải đủ bốn view qua JSON-RPC và mở màn hình quản lý/POS trên uth_coffee_test.,final-main-pos.png; logs/final-primary-readonly.txt
+RESTART,Đối chiếu gián đoạn dịch vụ,PASS,"Windows tắt 14:59:23, khởi động 14:59:32, PostgreSQL nhận kết nối 14:59:49.",logs/windows.txt; logs/postgres-events.txt
+ISOLATE,"Sao lưu, phục hồi và cô lập QA",PASS,"Khôi phục dump, đủ 661/661 đường dẫn, cổng loopback, 0 cron/SMTP/payment provider đang bật.",
+PROTECT,Bảo toàn phiên và đơn nguồn,PASS,"Phiên #10 mở, #25 nháp 44000, #26 và #27 đã thu 27500 mỗi đơn. Đối chiếu sau lần thử LAN khớp mốc trước khi sửa QR.",
+VIEWS,Tải bốn view từng lỗi qua JSON-RPC,PASS,"{""pos.category"": 1264, ""pos.details.wizard"": 1244, ""stock.quant"": 972, ""mrp.bom"": 1147}",logs/rpc-retest.txt
+BACKUI,Tải màn hình quản lý trong Edge,PASS,"Đã xác minh các màn hình danh mục POS, tồn, công thức, mua hàng, hóa đơn và báo cáo trong QA.",manager-report-wizard.png
+POSUI,Tải POS ở vai trò nhân viên tới màn hình khóa,PASS,"Bàn | Đăng ký | Đơn hàng | 15:49:17 | Thứ Tư | 02, Tháng 12, 2026 | Mở khoá máy tính tiền | Back-end",pos-staff.png
+CAT,"Tạo sản phẩm, danh mục và cập nhật giá",PASS,"[91, 7, 32000.0]",logs/orm-before.txt
+PO,Xác nhận đơn mua và giá nhà cung cấp,PASS,"[""P00005"", 360000.0, ""WH/IN/00005""]",logs/orm-before.txt
+RCV,Nhập kho và đối chiếu số lượng,PASS,"[""WH/IN/00005"", {""NL001"": 14.975, ""NL002"": 14.97, ""NL010"": 59.85}, {""NL001"": 16.975, ""NL002"": 14.97, ""NL010"": 59.85}]",logs/orm-before.txt
+BILL,Ghi sổ hóa đơn nhà cung cấp,PASS,"[""HÓA Đ/2026/12/0001"", 396000.0]",logs/orm-before.txt
+QRCFG,Sinh URL QR cho bàn 1,PASS,"[1, 10, ""CF002"", 25000.0]",logs/orm-before.txt
+QR,Tạo đơn qua JSON-RPC từ URL QR,PASS,"[28, 27500.0, 2]",logs/rpc-retest.txt
+RECEIVE,Nhân viên tiếp nhận đơn Self Order qua RPC,PASS,"[28, 10]",logs/rpc-retest.txt
+SALE,Thanh toán tiền mặt đơn từ Self Order,PASS,"[28, ""done"", 27500.0, true]",logs/orm-after.txt
+BOM,Xuất nguyên liệu theo đúng định mức,PASS,"[[""WH/POS/00022""], {""NL001"": 16.975, ""NL002"": 14.97, ""NL010"": 59.85}, {""NL001"": 16.95, ""NL002"": 14.94, ""NL010"": 59.7}]",logs/orm-after.txt
+RPT,Đối chiếu doanh thu và tồn,PASS,"[28, 27500.0, 16.95]",logs/orm-after.txt
+CANCEL,Hủy đơn nháp và kiểm tra tồn,PASS,"[32, {""NL001"": 16.95, ""NL002"": 14.94, ""NL010"": 59.7}]",logs/orm-after.txt
+REFUND,Hoàn nguyên liệu theo xuất thực tế,PASS,"[33, ""WH/POS/00023"", {""NL001"": 16.95, ""NL002"": 14.94, ""NL010"": 59.7}, {""NL001"": 16.975, ""NL002"": 14.97, ""NL010"": 59.85}]",logs/orm-after.txt
+INV,Ghi sổ hóa đơn khách hàng,PASS,"[""INV/2026/00001"", 27500.0]",logs/orm-after.txt
+PDF,Xuất PDF hóa đơn của đơn QR,PASS,"[""INV/2026/00001"", 58128]",
+NATIVEINV,Xuất PDF tự động từ POS và đối chiếu hoàn tiền,PASS,"[34, ""INV/2026/00002"", 61801, 35, -25000.0]",logs/orm-native.txt
+ACL,"Kiểm tra quyền nhân viên, quản lý và [demo chỉ đọc]",PASS,Manager can edit PO; staff cannot read PO; [demo chỉ đọc] can read but cannot edit PO,logs/orm-before.txt
+DESKTOP,Self Order desktop,PASS,"{""viewport"": [1440, 900], ""text"": ""Đồ ăn nhẹ\nĐồ uống\nĐồ ăn nhẹ\nBánh croissant\n27.500 ₫\nĐồ uống\nCà phê đen\n22.000 ₫\nBạc xỉu\n31.900 ₫\nCà phê muối\n38.500 ₫\nCà phê sữa\n27.500 ₫\nTrà đào\n38.500 ₫\nTrà sữa matcha\n42.900 ₫\nT""}",self-order-desktop.png; self-menu-desktop.png
+MOBILE,Self Order trên điện thoại mô phỏng,PASS,"{""viewport"": [390, 844], ""text"": ""Đồ ăn nhẹ\nĐồ uống\nĐồ ăn nhẹ\nBánh croissant\n27.500 ₫\nĐồ uống\nCà phê đen\n22.000 ₫\nBạc xỉu\n31.900 ₫\nCà phê muối\n38.500 ₫\nCà phê sữa\n27.500 ₫\nTrà đào\n38.500 ₫\nTrà sữa matcha\n42.900 ₫\nT""}",self-order-mobile.png; self-menu-mobile.png
+CARTUI,Thêm món và kiểm tra giỏ trên điện thoại,PASS,Đơn hàng của bạn | Bánh croissant | 1 | 27.500 ₫ | Tổng: 27.500 ₫ | Đơn hàng,self-order-cart.png
+PHONE,Quét QR bằng camera thiết bị thật,PASS,"QA qua Cloudflare: Người dùng xác nhận thử lại thành công bằng camera điện thoại thật. Lần đầu lỗi Oops do 403 /website/translations; đã sửa proxy QA. MAIN qua Wi-Fi LAN (03/12/2026): Android thật vào trực tiếp, xem banner dọc, hình thức phục vụ, món và giá, thêm 1 bánh croissant vào giỏ 27.500 ₫. Kiểm tra dừng ở giỏ hàng, trước bước gửi đơn và thanh toán.",TEST_RESULTS.md; logs/phone-browser-before.txt; logs/phone-browser-final.txt; 04_Kiem_thu (ảnh LAN)
+CLOSE,Đóng ca và đối soát tiền,PASS,"QA #11: PIN hợp lệ, nhận đơn #36, thu tiền mặt 27.500 ₫, đầu ca 100.000 ₫, kiểm đếm 127.500 ₫, chênh lệch 0 ₫, bút toán POSS/2026/12/0004.",logs/final-qa-readonly.txt; final-pos-opening.png; final-pos-closing.png
+INTEGRATION,"Thanh toán trực tuyến, email, tunnel",NOT RUN,"Chưa kiểm thử thanh toán thật/webhook/đối soát, gửi nhận email thật hoặc vận hành tunnel công khai production. Tunnel QA chỉ phục vụ PHONE.",logs/final-qa-readonly.txt
+PDF_EXPORT,Xuất PDF hóa đơn hai chiều và báo cáo phiên đóng,PASS,"QA: HTTP 200, PDF một trang, xác minh số hai hóa đơn và doanh thu 27.500 ₫ trên báo cáo phiên #11. Xuất PDF trên database chính chưa xác minh.",logs/final-pdf-complete.txt

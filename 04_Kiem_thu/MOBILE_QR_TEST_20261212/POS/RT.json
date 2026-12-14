@@ -1,0 +1,92 @@
+{
+  "db": "uth_coffee_qa",
+  "click_ms": 1797068430597,
+  "visible_ms": 1797068431309,
+  "before_timeOrigin": 1797068265701.3,
+  "after_timeOrigin": 1797068265701.3,
+  "columns": [
+    "id",
+    "tracking_number",
+    "pos_reference",
+    "state",
+    "table",
+    "mode",
+    "customer",
+    "total",
+    "lines: product,qty,price_unit,price_subtotal_incl"
+  ],
+  "orders": [
+    [
+      43,
+      "S15",
+      "260-1-000015",
+      "draft",
+      null,
+      "Mang đi",
+      "QA Mang Di 1212",
+      31900,
+      [
+        [
+          "[CF003] Bạc xỉu",
+          1,
+          29000,
+          31900
+        ]
+      ]
+    ],
+    [
+      42,
+      "S14",
+      "260-1-000014",
+      "draft",
+      null,
+      "Giao hàng",
+      "QA UTH 1212",
+      38500,
+      [
+        [
+          "[TT001] Trà đào",
+          1,
+          35000,
+          38500
+        ]
+      ]
+    ],
+    [
+      41,
+      "S13",
+      "260-1-000013",
+      "draft",
+      1,
+      "Dùng tại chỗ",
+      null,
+      44000,
+      [
+        [
+          "[CF001] Cà phê đen",
+          2,
+          20000,
+          44000
+        ]
+      ]
+    ],
+    [
+      44,
+      "S16",
+      "260-1-000016",
+      "draft",
+      2,
+      "Dùng tại chỗ",
+      null,
+      38500,
+      [
+        [
+          "[TT002] Trà vải",
+          1,
+          35000,
+          38500
+        ]
+      ]
+    ]
+  ]
+}

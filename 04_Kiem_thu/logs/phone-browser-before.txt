@@ -1,0 +1,9 @@
+HTTP 200 /pos-self/1 text/html
+HTTP 200 /web/assets/8b982e0/pos_self_order.assets.min.css text/css
+HTTP 200 /web/assets/b2e1b82/pos_self_order.assets.min.js application/javascript
+HTTP 403 /favicon.ico text/plain
+LOG error Failed to load resource: the server responded with a status of 403 ()
+HTTP 403 /website/translations
+LOG error Failed to load resource: the server responded with a status of 403 ()
+BODY Oops!
+Something went wrong... If you really are stuck, share the report with your friendly support service

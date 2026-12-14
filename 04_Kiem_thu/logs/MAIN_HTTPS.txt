@@ -1,0 +1,45 @@
+table 110 PASS
+table 101 PASS
+table 111 PASS
+table 112 PASS
+table 1 PASS
+table 102 PASS
+table 103 PASS
+table 104 PASS
+table 105 PASS
+table 106 PASS
+table 107 PASS
+table 108 PASS
+table 109 PASS
+table 2 PASS
+table 3 PASS
+table 4 PASS
+table 5 PASS
+table 6 PASS
+table 7 PASS
+table 8 PASS
+table 9 PASS
+table 10 PASS
+table 11 PASS
+table 12 PASS
+general QR PASS
+https://uth-coffee.tail69ef59.ts.net GET /web/login: 404
+https://uth-coffee.tail69ef59.ts.net GET /web/database/manager: 404
+https://uth-coffee.tail69ef59.ts.net GET /odoo: 404
+https://uth-coffee.tail69ef59.ts.net POST /web/session/authenticate: 404
+https://uth-coffee.tail69ef59.ts.net POST /web/dataset/call_kw: 404
+https://uth-coffee.tail69ef59.ts.net POST /jsonrpc: 404
+https://uth-coffee.tail69ef59.ts.net POST /xmlrpc/2/object: 404
+https://uth-coffee.tail69ef59.ts.net:8443 GET /web/login: 404
+https://uth-coffee.tail69ef59.ts.net:8443 GET /web/database/manager: 404
+https://uth-coffee.tail69ef59.ts.net:8443 GET /odoo: 404
+https://uth-coffee.tail69ef59.ts.net:8443 POST /web/session/authenticate: 404
+https://uth-coffee.tail69ef59.ts.net:8443 POST /web/dataset/call_kw: 404
+https://uth-coffee.tail69ef59.ts.net:8443 POST /jsonrpc: 404
+https://uth-coffee.tail69ef59.ts.net:8443 POST /xmlrpc/2/object: 404
+Internal MAIN /web/login: 200
+Internal MAIN /pos/ui/1: 303
+MAIN /web/binary/company_logo?company=1: 200
+MAIN /web/static/lib/odoo_ui_icons/fonts/odoo_ui_icons.woff2: 200
+MAIN /web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2: 200
+MAIN /uth_coffee_management/static/src/img/self_order/portrait/banner-926.webp: 200

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="self_order_index_uth_coffee" inherit_id="pos_self_order.index">
+        <xpath expr="//body" position="attributes">
+            <attribute name="t-att-class">'uth-coffee-self-order' if session_info['db'] == 'uth_coffee_test' and session_info['data']['config_id'] == 1 else None</attribute>
+        </xpath>
+    </template>
+</odoo>

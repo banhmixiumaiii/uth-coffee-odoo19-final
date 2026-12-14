@@ -1,0 +1,3 @@
+VIEWS PASS {'pos.category': 1264, 'pos.details.wizard': 1244, 'stock.quant': 972, 'mrp.bom': 1147}
+QR PASS [28, 27500.0, 2]
+RECEIVE PASS [28, 10]

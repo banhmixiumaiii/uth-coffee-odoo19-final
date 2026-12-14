@@ -1,0 +1,9 @@
+Public QA Self Order: HTTP 200
+/web/database/manager 403
+/web/login 403
+/odoo 403
+/xmlrpc/2/object 403
+/jsonrpc 403
+Order submission: HTTP 403
+relations valid JSON-RPC
+data valid JSON-RPC

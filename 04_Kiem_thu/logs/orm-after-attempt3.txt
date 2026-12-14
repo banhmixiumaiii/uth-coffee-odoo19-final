@@ -1,0 +1,3 @@
+raise UserError(_("Unable to find Wkhtmltopdf on this system. The PDF can not be created."))
+odoo.exceptions.UserError: Không thể tìm thấy Wkhtmltopdf trên hệ thống này. Không thể tạo PDF.
+{'id': 'SALE', 'status': 'FAIL', 'evidence': 'UserError: Không thể tìm thấy Wkhtmltopdf trên hệ thống này. Không thể tạo PDF.'}

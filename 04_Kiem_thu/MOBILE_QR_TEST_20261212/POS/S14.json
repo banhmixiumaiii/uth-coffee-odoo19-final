@@ -1,0 +1,21 @@
+[
+  {
+    "id": 42,
+    "state": "draft",
+    "total": 38500,
+    "table": null,
+    "code": "S14",
+    "mode": "Giao hàng",
+    "customer": "QA UTH 1212",
+    "phone": "+84900000000",
+    "slot": null,
+    "lines": [
+      [
+        "[TT001] Trà đào",
+        1,
+        35000,
+        38500
+      ]
+    ]
+  }
+]

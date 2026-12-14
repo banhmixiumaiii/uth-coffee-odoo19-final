@@ -1,0 +1,23 @@
+{
+  "database": "uth_coffee_qa",
+  "order_id": 37,
+  "pos_reference": "260-1-000011",
+  "state": "draft",
+  "self_ordering_table_id": 14,
+  "table_number": 101,
+  "session_id": 10,
+  "pos_config_id": 1,
+  "amount_total": 22000.0,
+  "cashier_table_id": null,
+  "lines": [
+    {
+      "product_id": 28,
+      "name": {
+        "en_US": "C\u00e0 ph\u00ea \u0111en",
+        "vi_VN": "C\u00e0 ph\u00ea \u0111en"
+      },
+      "quantity": 1.0,
+      "total": 22000.0
+    }
+  ]
+}

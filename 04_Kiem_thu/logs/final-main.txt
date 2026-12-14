@@ -1,0 +1,6 @@
+Authenticated Odoo administrator, uth_coffee_test
+pos.category list 1264
+pos.details.wizard form 1244
+stock.quant list 972
+mrp.bom list 1147
+POS #10 and orders unchanged across authenticated checks

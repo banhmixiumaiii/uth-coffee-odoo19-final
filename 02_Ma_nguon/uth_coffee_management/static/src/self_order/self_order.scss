@@ -1,0 +1,181 @@
+$uth-self-order-green: #145c43;
+
+body.uth-coffee-self-order {
+    --primary: #{$uth-self-order-green};
+    --primary-rgb: 20, 92, 67;
+    --companyColor: #{$uth-self-order-green};
+    --secondary-active-background: #e8f2ee;
+    --secondary-active-border: #{$uth-self-order-green};
+
+    height: 100vh;
+    height: 100dvh;
+
+    .uth-self-order-banner {
+        height: auto !important; // Overrides Bootstrap's vh-100 utility.
+        flex: 1 1 0;
+        min-height: 0;
+        background-color: #12352b;
+    }
+
+    .uth-self-order-picture,
+    .uth-self-order-picture img {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .uth-self-order-picture img {
+        object-fit: contain;
+    }
+
+    .o_pos_landing_footer {
+        position: static !important; // Overrides Bootstrap's position-absolute utility.
+        flex: 0 0 auto;
+        margin-top: auto;
+        max-height: 50vh;
+        max-height: 50dvh;
+        overflow-y: auto;
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .text-primary {
+        --color: var(--primary);
+    }
+
+    .btn-link {
+        --btn-color: var(--primary);
+        --btn-hover-color: #104a36;
+        --btn-active-color: #0c392a;
+    }
+
+    .border-primary {
+        border-color: var(--primary) !important;
+    }
+
+    .text-bg-primary {
+        background-color: var(--primary) !important;
+        color: #fff !important;
+
+        .btn-link {
+            color: inherit !important;
+        }
+
+        .btn-light {
+            --btn-color: var(--primary);
+        }
+    }
+
+    .o_self_background {
+        background-color: #f3f7f5;
+    }
+
+    .btn:is(.btn-primary, .uth-self-order-action) {
+        --btn-color: #fff;
+        --btn-bg: #{$uth-self-order-green};
+        --btn-border-color: #{$uth-self-order-green};
+        --btn-hover-color: #fff;
+        --btn-hover-bg: #104a36;
+        --btn-hover-border-color: #104a36;
+        --btn-focus-shadow-rgb: 20, 92, 67;
+        --btn-active-color: #fff;
+        --btn-active-bg: #0c392a;
+        --btn-active-border-color: #0c392a;
+        --btn-disabled-color: #fff;
+        --btn-disabled-bg: #{$uth-self-order-green};
+        --btn-disabled-border-color: #{$uth-self-order-green};
+    }
+
+    :is(.o_self_product_list_page, .o_self_cart_page).vh-100 {
+        height: 100% !important;
+        min-height: 0;
+
+        .page-buttons,
+        .o_self_footer {
+            flex-shrink: 0;
+        }
+
+        .page-buttons {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    }
+
+    .o_self_product_list_page {
+        .uth-self-order-menu-brand img {
+            width: 3.5rem;
+            height: 3.5rem;
+            object-fit: contain;
+        }
+
+        .uth-self-order-menu-scroll {
+            min-height: 0;
+            overscroll-behavior-y: contain;
+        }
+
+        .product_img {
+            background-color: #fff;
+            border-radius: 0.75rem;
+
+            img {
+                object-fit: contain !important;
+            }
+        }
+
+        .o_self_product_box .text-primary {
+            color: var(--primary) !important;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .o_self_product_list_page {
+            .uth-self-order-menu-brand img {
+                width: 2.5rem;
+                height: 2.5rem;
+            }
+
+            .category_list {
+                padding-block: 0.375rem !important;
+            }
+
+            .category_btn > div,
+            .child_category_btn {
+                min-height: 2.25rem;
+            }
+
+            .product_container {
+                padding-inline: 0.75rem;
+
+                section > .fs-2 {
+                    padding-inline-start: 0 !important;
+                    font-size: 1.25rem !important;
+                }
+
+                .product_list {
+                    gap: 0.5rem;
+                }
+
+                .o_self_product_box {
+                    margin-bottom: 0;
+                    padding: 0.625rem !important;
+                    border: 1px solid #e1ebe6;
+                    border-radius: 0.75rem !important;
+                }
+            }
+
+            .product_img {
+                width: clamp(4rem, 23vw, 5.5rem);
+            }
+        }
+
+        .page-buttons .o_self_footer {
+            padding-block: 0.5rem !important;
+
+            .cart {
+                min-height: 2.75rem;
+            }
+
+            .to-order .text-primary {
+                font-size: 1rem !important;
+            }
+        }
+    }
+}

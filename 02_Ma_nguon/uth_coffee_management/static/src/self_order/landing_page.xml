@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="uth_coffee_management.SelfOrderLandingPage"
+       t-inherit="pos_self_order.LandingPage" t-inherit-mode="extension">
+        <xpath expr="//div[@t-ref='carousel']/parent::div" position="attributes">
+            <attribute name="class" add="uth-self-order-banner" separator=" "/>
+        </xpath>
+        <xpath expr="//div[@t-ref='carousel']//div[@t-as='imageId']" position="attributes">
+            <attribute name="t-attf-style"/>
+            <attribute name="t-att-style">uthCoffeeBranding ? null : "background-image: url('/web/image/ir.attachment/" + imageId + "/raw'); background-size: cover; background-position: center;"</attribute>
+        </xpath>
+        <xpath expr="//div[@t-ref='carousel']//div[@t-as='imageId']" position="inside">
+            <picture t-if="uthCoffeeBranding" class="uth-self-order-picture">
+                <t t-set="portraitUrl" t-value="uthPortraitUrl(imageId)"/>
+                <source t-if="portraitUrl"
+                        media="(max-width: 767px) and (orientation: portrait)"
+                        t-att-srcset="portraitUrl"/>
+                <img t-attf-src="/web/image/ir.attachment/{{imageId}}/raw"
+                     t-on-error="uthUseLandscapeFallback" alt="" draggable="false"/>
+            </picture>
+        </xpath>
+        <xpath expr="//a[@t-attf-class='btn btn-lg btn-{{link.style}} w-100']" position="attributes">
+            <attribute name="t-attf-class" add="{{ link.url === '/pos-self/' + selfOrder.config.id + '/products' ? 'uth-self-order-action' : '' }}" separator=" "/>
+        </xpath>
+    </t>
+</templates>
